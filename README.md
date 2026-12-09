@@ -4,7 +4,7 @@
 
 No sign-up. No backend. No jargon. Just open `index.html` and start.
 
-![The ₹ealize planner](images/01-planner-sample.jpg)
+![The ₹ealize planner](01-planner-sample.jpg)
 
 ---
 
@@ -24,7 +24,7 @@ I'm a designer, not a developer. I designed every screen, wrote every label, and
 | file | what it is |
 |---|---|
 | `index.html` | the whole app. Design, styles and code, all in one file |
-| `images/` | the screenshots you see on this page |
+| `` | the screenshots you see on this page |
 | `README.md` | this page |
 | `process` | notes from my design process |
 
@@ -37,61 +37,61 @@ That's it. No folders of dependencies, nothing to install.
 ### 1. Open it and look around
 The app opens with a sample budget (₹60,000 a month) so you can see how everything fits together before you add your own numbers. Everything is on one screen: your income, where it goes, how healthy it is, your goal and a tip.
 
-![Planner with sample data](images/01-planner-sample.jpg)
+![Planner with sample data](01-planner-sample.jpg)
 
 ### 2. Start fresh
 Hit **Reset all** and you get a clean slate. Every card says "Nothing here yet" instead of showing scary zeros.
 
-![Empty planner after reset](images/02-planner-reset.jpg)
+![Empty planner after reset](02-planner-reset.jpg)
 
 ### 3. Type your income
 Add what you take home each month. **Auto-fill** instantly splits it using the 50/30/20 rule: 50% Needs, 30% Wants, 20% for Emergency, Debt and Savings. It's a starting point, not a rule. Change any limit and auto-fill steps aside.
 
-![Income entered with auto-fill](images/03-income-autofill.jpg)
+![Income entered with auto-fill](03-income-autofill.jpg)
 
 ### 4. Upload your bank statement
 Click **Upload statement** and choose a `.csv` file from your bank. ₹ealize finds the description and amount columns, cleans up the messy bank text (so `UPI-SWIGGY-ORDER-4029...` becomes "Swiggy order"), and shows a review table. Tick what you want, choose a category for each row, then click **Add selected**. Nothing is added until you say so.
 
-![Review statement](images/04-review-statement.jpg)
+![Review statement](04-review-statement.jpg)
 
 ### 5. Set a savings goal
 Name it, set a target and say how much you've saved. ₹ealize tells you how many months are left and the month you'll get there at your current savings.
 
-![Goal editor](images/05-goal-edit.jpg)
+![Goal editor](05-goal-edit.jpg)
 
 ### 6. See how you're doing
 Your categories show plain-language status ("₹10,430 under limit"), the health score updates, and the tip card gives one specific next step.
 
-![Planner with real data](images/06-planner-with-data.jpg)
+![Planner with real data](06-planner-with-data.jpg)
 
 ### 7. Understand your score
 The **Financial health** score is out of 100 and comes from four checks: Needs within 50%, Debt under 20% of income, Emergency fund and Savings rate. Click **How is this calculated?** to see exactly how.
 
-![Health score explained](images/07-health-explained.jpg)
+![Health score explained](07-health-explained.jpg)
 
 ### 8. Learn something
 The **Learn** tab is a small money school. Short guides on basics, safety nets, debt, investing, government schemes, protection and business, plus a 12-month roadmap and a comparison table.
 
-![Money school](images/08-learn-home.jpg)
+![Money school](08-learn-home.jpg)
 
 ### 9. Do the maths in a guide
 Guides end with something you can act on. The safety-net guide has a calculator (monthly basics × 3 or 6 months). It's pre-filled from your own plan, and **Add as goal** sends the target straight back to the planner.
 
-![Guide with calculator](images/09-guide-calculator.jpg)
+![Guide with calculator](09-guide-calculator.jpg)
 
 ### 10. Export a PDF
 **Preview & export** shows a clean one-page summary of your month. Download it as a PDF to keep or share.
 
-![Export preview](images/10-preview-export.jpg)
+![Export preview](10-preview-export.jpg)
 
 ### Little extras
 - A floating **calculator** is always one tap away
 - **Month picker** to move between months. A new month copies the last one so you're never starting from scratch
 - **"All changes saved"** reminder, because everything saves automatically
 
-![Floating calculator](images/11-floating-calculator.jpg)
+![Floating calculator](11-floating-calculator.jpg)
 
-<img src="images/12-mobile.jpg" alt="₹ealize on mobile" width="300">
+<img src="12-mobile.jpg" alt="₹ealize on mobile" width="300">
 
 It works on a phone too, with the layout stacking into one column.
 
