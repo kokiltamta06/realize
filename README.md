@@ -4,7 +4,7 @@
 
 No sign-up. No backend. No jargon. Just open `index.html` and start.
 
-![The ₹ealize planner](01-planner-sample.jpg)
+<img width="1400" height="875" alt="01-planner-sample" src="https://github.com/user-attachments/assets/d3ff92ef-e1a3-4583-8f11-01c539027cc5" />
 
 ---
 
@@ -37,63 +37,60 @@ That's it. No folders of dependencies, nothing to install.
 ### 1. Open it and look around
 The app opens with a sample budget (₹60,000 a month) so you can see how everything fits together before you add your own numbers. Everything is on one screen: your income, where it goes, how healthy it is, your goal and a tip.
 
-![Planner with sample data](01-planner-sample.jpg)
-
+<img width="1400" height="875" alt="01-planner-sample" src="https://github.com/user-attachments/assets/6e19cce7-2d8c-4594-9090-43107cff9919" />
 ### 2. Start fresh
 Hit **Reset all** and you get a clean slate. Every card says "Nothing here yet" instead of showing scary zeros.
 
-![Empty planner after reset](02-planner-reset.jpg)
+<img width="1400" height="875" alt="02-planner-reset" src="https://github.com/user-attachments/assets/dcd265a9-30c0-4abc-aaa5-e4eff3746011" />
 
 ### 3. Type your income
 Add what you take home each month. **Auto-fill** instantly splits it using the 50/30/20 rule: 50% Needs, 30% Wants, 20% for Emergency, Debt and Savings. It's a starting point, not a rule. Change any limit and auto-fill steps aside.
 
-![Income entered with auto-fill](03-income-autofill.jpg)
+<img width="1400" height="875" alt="03-income-autofill" src="https://github.com/user-attachments/assets/3d5e159e-19ed-49c6-85a2-11f62606690a" />
 
 ### 4. Upload your bank statement
 Click **Upload statement** and choose a `.csv` file from your bank. ₹ealize finds the description and amount columns, cleans up the messy bank text (so `UPI-SWIGGY-ORDER-4029...` becomes "Swiggy order"), and shows a review table. Tick what you want, choose a category for each row, then click **Add selected**. Nothing is added until you say so.
 
-![Review statement](04-review-statement.jpg)
+<img width="1400" height="875" alt="04-review-statement" src="https://github.com/user-attachments/assets/2bf6f204-04ba-480b-b171-06e1b0313fcf" />
 
 ### 5. Set a savings goal
 Name it, set a target and say how much you've saved. ₹ealize tells you how many months are left and the month you'll get there at your current savings.
 
-![Goal editor](05-goal-edit.jpg)
+<img width="1400" height="875" alt="05-goal-edit" src="https://github.com/user-attachments/assets/294dd076-0c51-4fd7-8d86-c742224c6c13" />
 
 ### 6. See how you're doing
 Your categories show plain-language status ("₹10,430 under limit"), the health score updates, and the tip card gives one specific next step.
 
-![Planner with real data](06-planner-with-data.jpg)
+<img width="1400" height="875" alt="06-planner-with-data" src="https://github.com/user-attachments/assets/05a17f4f-d2d1-4557-acc4-73fd817226e1" />
 
 ### 7. Understand your score
 The **Financial health** score is out of 100 and comes from four checks: Needs within 50%, Debt under 20% of income, Emergency fund and Savings rate. Click **How is this calculated?** to see exactly how.
 
-![Health score explained](07-health-explained.jpg)
+<img width="1400" height="875" alt="07-health-explained" src="https://github.com/user-attachments/assets/d5d40a51-3496-43a2-9c8c-b48e850a7691" />
 
 ### 8. Learn something
 The **Learn** tab is a small money school. Short guides on basics, safety nets, debt, investing, government schemes, protection and business, plus a 12-month roadmap and a comparison table.
 
-![Money school](08-learn-home.jpg)
+<img width="1400" height="875" alt="08-learn-home" src="https://github.com/user-attachments/assets/82936381-bbe4-4df8-826b-a55b07305e83" />
 
 ### 9. Do the maths in a guide
 Guides end with something you can act on. The safety-net guide has a calculator (monthly basics × 3 or 6 months). It's pre-filled from your own plan, and **Add as goal** sends the target straight back to the planner.
 
-![Guide with calculator](09-guide-calculator.jpg)
-
+<img width="1400" height="875" alt="09-guide-calculator" src="https://github.com/user-attachments/assets/40ae7b2d-15d2-4f5a-a1da-e88e53225efa" />
 ### 10. Export a PDF
 **Preview & export** shows a clean one-page summary of your month. Download it as a PDF to keep or share.
 
-![Export preview](10-preview-export.jpg)
+<img width="1400" height="875" alt="10-preview-export" src="https://github.com/user-attachments/assets/cc516ae8-7bc5-492d-9f1f-24b8af8d6a08" />
 
 ### Little extras
 - A floating **calculator** is always one tap away
 - **Month picker** to move between months. A new month copies the last one so you're never starting from scratch
 - **"All changes saved"** reminder, because everything saves automatically
 
-![Floating calculator](11-floating-calculator.jpg)
-
-<img src="12-mobile.jpg" alt="₹ealize on mobile" width="300">
+<img width="1400" height="875" alt="11-floating-calculator" src="https://github.com/user-attachments/assets/15c3d37e-829d-45c2-96fc-8dff7845329d" />
 
 It works on a phone too, with the layout stacking into one column.
+<img width="780" height="1688" alt="12-mobile" src="https://github.com/user-attachments/assets/447c96bd-7c22-4696-b7b2-c8108e6ec1f4" />
 
 ---
 
