@@ -1,4 +1,4 @@
-# ₹ealize
+# ₹ealize Finance
 
 > a money planner + tiny money school, made for people who get anxious when the salary hits and vanishes by the 15th.
 
