@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36086409/README.md)
+[README.md](https://github.com/user-attachments/files/36091394/README.md)
 # ₹ealize
 
 > a money planner + tiny money school, made for people who get anxious when the salary hits and vanishes by the 15th.
