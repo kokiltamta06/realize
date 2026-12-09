@@ -1,5 +1,5 @@
 [PROCESS.md](https://github.com/user-attachments/files/36092389/PROCESS.md)
-# how ₹ealize was designed
+# How ₹ealize was designed
 
 > the design process behind the app. Four rounds, and each one started with me being honest about what was wrong with the last.
 
@@ -7,7 +7,7 @@
 
 ---
 
-## the short version
+## The short version
 
 People around me were anxious about money but had no simple way to see where it went or what to do next. I designed ₹ealize to turn a bank statement into a budget, say how you're doing in plain words, and teach personal finance through short guides that link back to your own numbers.
 
