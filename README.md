@@ -8,7 +8,7 @@ No sign-up. No backend. No jargon. Just open `index.html` and start.
 
 ---
 
-## the story
+## The story
 
 I kept hearing the same thing from friends: *"I don't know where my money goes."*
 Notebooks felt like homework. Budget apps felt like they were made for people who already understand money. And finance reels never connected to anyone's actual numbers.
@@ -91,7 +91,7 @@ Guides end with something you can act on. The safety-net guide has a calculator 
 
 It works on a phone too, with the layout stacking into one column.
 
-<img width="350" height="500" alt="12-mobile" src="https://github.com/user-attachments/assets/447c96bd-7c22-4696-b7b2-c8108e6ec1f4" />
+<img width="320" height="500" alt="12-mobile" src="https://github.com/user-attachments/assets/447c96bd-7c22-4696-b7b2-c8108e6ec1f4" />
 
 ---
 
