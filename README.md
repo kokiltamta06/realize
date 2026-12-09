@@ -1,224 +1,167 @@
-# ₹ealize Finance — Product Design Case Study
+[README.md](https://github.com/user-attachments/files/36086409/README.md)
+# ₹ealize
 
-> A personal finance dashboard designed for young working professionals in India.
-> Built as a zero-dependency, single-file web app — no backend, no login, no friction.
+> a money planner + tiny money school, made for people who get anxious when the salary hits and vanishes by the 15th.
 
-<img width="1438" height="818" alt="realize proof" src="https://github.com/user-attachments/assets/4e9803b1-8489-479a-9bcd-5d2845ebe404" />
+No sign-up. No backend. No jargon. Just open `index.html` and start.
 
----
-
-## About This Project
-
-₹ealize Finance is a self-initiated project I designed and built end-to-end to solve a real gap — most budgeting tools are either too complex, require cloud accounts, or are built around Western financial patterns that don't reflect how people in India manage money (UPI-first lifestyle, EMI stacking, informal income).
-
-The design constraint was deliberate: the entire product had to live in a single HTML file, work fully offline, and deliver a complete financial picture in under two minutes of input. This constraint shaped every design decision.
-
-This document covers my full design process — research, architecture, component logic, AI-assisted workflows, and technical implementation decisions — as part of my product design portfolio.
+![The ₹ealize planner](images/01-planner-sample.jpg)
 
 ---
 
-## My Role
+## the story
 
-**Solo Product Designer & Front-End Implementer**
+I kept hearing the same thing from friends: *"I don't know where my money goes."*
+Notebooks felt like homework. Budget apps felt like they were made for people who already understand money. And finance reels never connected to anyone's actual numbers.
 
-| Responsibility | Method |
+So I designed something that does the boring part for you, tells you how you're doing in plain words, and teaches you the rest, one small card at a time.
+
+I'm a designer, not a developer. I designed every screen, wrote every label, and **vibe coded** the whole thing with Claude. I decided how it should look and feel, Claude helped me turn it into code.
+
+---
+
+## what's inside this repo
+
+| file | what it is |
 |---|---|
-| User research & problem framing | Qualitative interviews, competitive analysis |
-| Information architecture | Flow mapping, card sorting |
-| Wireframing & prototyping | Low-fi sketches → Figma → live HTML prototype |
-| Visual & interaction design | Custom design system, CSS micro-animations |
-| AI-assisted design workflows | Claude (Anthropic) for iteration, code generation, copy |
-| Usability review | Heuristic evaluation, think-aloud sessions |
+| `index.html` | the whole app. Design, styles and code, all in one file |
+| `images/` | the screenshots you see on this page |
+| `README.md` | this page |
+| `process` | notes from my design process |
 
-Building the final implementation myself gave me direct control over spacing systems, transition timing, and component state behaviour — eliminating the gap between design intent and delivered output.
+That's it. No folders of dependencies, nothing to install.
 
 ---
 
-## AI in My Design Workflow
+## how it works, step by step
 
-This project was designed using a **human-led, AI-assisted workflow**. I used [Claude (Anthropic)](https://claude.ai) as a design and development collaborator throughout the process. Below is a transparent breakdown of where and how AI was used — and where it was not.
+### 1. Open it and look around
+The app opens with a sample budget (₹60,000 a month) so you can see how everything fits together before you add your own numbers. Everything is on one screen: your income, where it goes, how healthy it is, your goal and a tip.
 
-### Where AI accelerated my process
+![Planner with sample data](images/01-planner-sample.jpg)
 
-| Stage | AI Usage | My Contribution |
-|---|---|---|
-| **Competitive research** | Rapid summarisation of fintech app patterns (YNAB, Walnut, Fi Money) | Framed the right questions, evaluated outputs critically |
-| **Copy & microcopy** | Generated label variants for category names, error states, empty states | Selected, edited, and contextualised all final copy |
-| **CSS implementation** | Translated design decisions (spacing, transitions, colour tokens) into production CSS | Defined the design system — AI executed the syntax |
-| **Component iteration** | Generated multiple toggle, card, and modal layout variants from my specs | Evaluated options against UX criteria, made final calls |
-| **PDF export logic** | Built html2canvas + jsPDF pipeline from my specified requirements | Defined the export layout, verified output quality |
-| **README & documentation** | Drafted structure and content from my design notes | Reviewed, restructured, and rewrote for accuracy and voice |
+### 2. Start fresh
+Hit **Reset all** and you get a clean slate. Every card says "Nothing here yet" instead of showing scary zeros.
 
-### Where AI was not used
-- **Design decisions** — layout hierarchy, colour semantics, component behaviour, and interaction patterns were all made by me
-- **User research** — interviews, synthesis, and insight generation were done manually
-- **Information architecture** — the three-column cognitive flow model was defined by me before any implementation began
-- **Design rationale** — all reasoning in this document reflects my own thinking
+![Empty planner after reset](images/02-planner-reset.jpg)
 
-> **My view on AI in design:** AI handles execution speed. The designer still owns the problem framing, the taste, and the judgment. Using AI without understanding the output is a risk; using it as a force multiplier for a clear-thinking designer is a genuine skill advantage.
+### 3. Type your income
+Add what you take home each month. **Auto-fill** instantly splits it using the 50/30/20 rule: 50% Needs, 30% Wants, 20% for Emergency, Debt and Savings. It's a starting point, not a rule. Change any limit and auto-fill steps aside.
 
----
+![Income entered with auto-fill](images/03-income-autofill.jpg)
 
-## Problem Statement
+### 4. Upload your bank statement
+Click **Upload statement** and choose a `.csv` file from your bank. ₹ealize finds the description and amount columns, cleans up the messy bank text (so `UPI-SWIGGY-ORDER-4029...` becomes "Swiggy order"), and shows a review table. Tick what you want, choose a category for each row, then click **Add selected**. Nothing is added until you say so.
 
-> *How might we help young salaried professionals in India understand and manage their monthly finances — without adding complexity to their lives?*
+![Review statement](images/04-review-statement.jpg)
 
-### Competitive analysis snapshot
+### 5. Set a savings goal
+Name it, set a target and say how much you've saved. ₹ealize tells you how many months are left and the month you'll get there at your current savings.
 
-| Product | Strength | Gap for Indian users |
-|---|---|---|
-| YNAB | Powerful envelope budgeting | Subscription cost, US-centric, requires bank sync |
-| Walnut | SMS-based auto-tracking | Discontinued, privacy concerns |
-| Fi Money | Modern UX, savings focus | Requires account + linked bank |
-| Google Sheets | Total flexibility | High friction, no structure for non-finance users |
-| **₹ealize** | Zero friction, offline, India-first | — |
+![Goal editor](images/05-goal-edit.jpg)
 
-### Key pain points from research
-- Mandatory account creation creates a trust barrier before the product delivers any value
-- Western budget categories (401k, mortgage) create cognitive friction for Indian users
-- Bank CSV exports exist but require manual interpretation — no tool bridges this for non-technical users
-- Users want scenario modelling ("what if I cut dining?") but don't want to lose their data doing it
+### 6. See how you're doing
+Your categories show plain-language status ("₹10,430 under limit"), the health score updates, and the tip card gives one specific next step.
 
----
+![Planner with real data](images/06-planner-with-data.jpg)
 
-## Information Architecture
+### 7. Understand your score
+The **Financial health** score is out of 100 and comes from four checks: Needs within 50%, Debt under 20% of income, Emergency fund and Savings rate. Click **How is this calculated?** to see exactly how.
 
-The dashboard maps directly to the sequential mental model users described in research:
+![Health score explained](images/07-health-explained.jpg)
 
-```
-What do I earn?
-      ↓
-What do I spend — and on what?
-      ↓
-What's left over?
-      ↓
-Am I financially healthy? Am I on track for my goal?
-```
+### 8. Learn something
+The **Learn** tab is a small money school. Short guides on basics, safety nets, debt, investing, government schemes, protection and business, plus a 12-month roadmap and a comparison table.
 
-This cognitive sequence is expressed spatially as a left → centre → right layout:
+![Money school](images/08-learn-home.jpg)
 
-```
-┌─────────────────────┬──────────────────────────────┬─────────────────────┐
-│   LEFT PANEL        │      CENTRE GRID             │   RIGHT PANEL       │
-│                     │                              │                     │
-│  Monthly Income     │  Needs  │  Wants            │  Projected Savings  │
-│  Financial Health   │─────────┼──────────         │  Savings Goal       │
-│                     │Emergency│  Debt             │                     │
-└─────────────────────┴──────────────────────────────┴─────────────────────┘
-```
+### 9. Do the maths in a guide
+Guides end with something you can act on. The safety-net guide has a calculator (monthly basics × 3 or 6 months). It's pre-filled from your own plan, and **Add as goal** sends the target straight back to the planner.
 
-The centre grid uses a 2×2 layout matching the four-quadrant mental model users naturally described. Left and right panels are fixed-width (280px) with the centre grid consuming remaining space — prioritising the data-entry area.
+![Guide with calculator](images/09-guide-calculator.jpg)
+
+### 10. Export a PDF
+**Preview & export** shows a clean one-page summary of your month. Download it as a PDF to keep or share.
+
+![Export preview](images/10-preview-export.jpg)
+
+### Little extras
+- A floating **calculator** is always one tap away
+- **Month picker** to move between months. A new month copies the last one so you're never starting from scratch
+- **"All changes saved"** reminder, because everything saves automatically
+
+![Floating calculator](images/11-floating-calculator.jpg)
+
+<img src="images/12-mobile.jpg" alt="₹ealize on mobile" width="300">
+
+It works on a phone too, with the layout stacking into one column.
 
 ---
 
-## Key Design Decisions
+## tech stack
 
-### 1 — Three-column fixed layout over a tabbed flow
-Early explorations used a tabbed interface (Income → Expenses → Summary). In walkthroughs, users consistently tried to see income and expenses simultaneously when thinking about savings. The all-visible layout eliminates navigation entirely — there is only one screen state.
+For the developers. It's intentionally simple.
 
-**Technical implication:** Required a `grid-template-columns: 280px 1fr 280px` layout with `overflow: hidden` on the body and independent scroll on the centre panel only.
+| what | how |
+|---|---|
+| **Structure** | Plain HTML, one file (`index.html`) |
+| **Styling** | Plain CSS with custom properties (variables) for colours and spacing, no framework |
+| **Logic** | Vanilla JavaScript, no framework and no build step |
+| **Storage** | Browser `localStorage`. Data never leaves the device |
+| **Statement import** | `FileReader` API parses a `.csv` in the browser. Column detection looks for description / particulars / narration and amount / debit / withdrawal headers |
+| **PDF export** | [html2canvas](https://html2canvas.hertzen.com/) 1.4.1 + [jsPDF](https://github.com/parallax/jsPDF) 2.5.1, loaded from cdnjs |
+| **Font** | [Poppins](https://fonts.google.com/specimen/Poppins) from Google Fonts |
+| **Icons & logo** | Inline SVG |
+| **Hosting** | Static file. Works from your desktop, GitHub Pages or any static host |
+| **Dependencies to install** | None |
 
-### 2 — Non-destructive category toggling
-Users needed to model scenarios without losing data. The toggle switch disables a category's contribution to the total calculation without removing rows. This required separating the `sectionState` object from the DOM — toggling updates state and triggers `calculate()` rather than hiding or deleting elements.
+### how the code is organised
+Everything lives in `index.html`, in this order: styles, markup, then one script block.
 
-### 3 — Health score reduced to a single ratio
-I evaluated three scoring models:
-- **50/30/20 rule compliance** — too prescriptive, fails for debt-heavy users
-- **Multi-axis radar chart** — visually complex, hard to act on
-- **Savings ratio (savings ÷ income × 100)** — single, actionable, universally understood ✓
+- **State.** One `store` object holds every month's budget (income and items per category), the savings goal, the emergency fund and the current month. It is saved to `localStorage` after every change, and a sample budget loads the first time you open the app
+- **Categories.** Needs, Wants, Emergency and Debt are defined once and drive the cards, colours, limits and export
+- **Health score.** Four weighted checks with partial credit, calculated in one function so the "how is this calculated" panel always matches the score
+- **Money school.** The guides are a plain array of objects, so adding a guide means adding one object (id, topic, read time, title, summary, sections and a closing callout)
+- **Rendering.** Small functions rebuild each card from the store, so the UI always matches the data
 
-The donut chart at `cutout: 85%` is proportioned to read as a gauge rather than a pie — the ring thickness (7.5% of diameter) is intentional. The score overlaid at the centre creates a single focal point.
-
-### 4 — CSV parser with noise-stripping logic
-Indian bank statement CSVs contain heavily encoded transaction descriptions (e.g. `UPI-SETTLEMENT-ZOMATO@OKAXIS-REF123456789`). A regex-based cleaning pipeline strips UPI prefixes, reference numbers, and bank codes to surface readable merchant names. Column detection uses fuzzy header matching against known Indian bank export formats (HDFC, ICICI, SBI, Axis, Kotak).
-
-### 5 — Preview-before-export pattern
-A direct "Export PDF" button would produce output the user hasn't verified. The preview modal shows a rendered export sheet — styled distinctly from the dashboard (white background, print-optimised layout) — before any file is generated. This follows a standard confirm-before-commit pattern that reduces export errors and builds confidence in the output.
-
----
-
-
-
-## Component Specifications
-
-| Component | Spec | Design Rationale |
-|---|---|---|
-| **Expense row** | `grid: 1fr 80px 28px`, 8px gap | Label dominates; amount is fixed-width for visual alignment; remove is minimal |
-| **Card border radius** | `14px` | Softer than typical SaaS (8px) — approachable for a personal finance context |
-| **Toggle switch** | 36×20px, 14px thumb, 200ms ease | Proportioned for thumb-tap on mobile future iteration |
-| **Donut chart** | `cutout: 85%`, 140px canvas | Ring width ≈ 10px — readable as a gauge at this size |
-| **Progress bar** | 6px height, `border-radius: 10px` | Deliberately thin — goal card is secondary information |
-| **Input focus** | `border: 1px solid #c8d0d8`, bg → white | Low-contrast focus ring reduces visual noise in data-entry context |
-| **Modal backdrop** | `rgba(0,0,0,0.4)` + `backdrop-filter: blur(4px)` | Blurred background maintains context without full occlusion |
+### run it locally
+No install. Download the repo and double-click `index.html`.
+(PDF export and the Poppins font need an internet connection.)
 
 ---
 
-## Interaction & Animation Spec
+## how it looks and feels
 
-| Interaction | Duration | Easing | Purpose |
-|---|---|---|---|
-| Splash exit | 800ms | `ease-in-out` | Smooth brand reveal |
-| Splash logo entrance | 800ms | `cubic-bezier(0.175, 0.885, 0.32, 1.275)` | Elastic overshoot — memorable |
-| Toggle thumb | 200ms | `ease` | Confirms state change without drawing attention |
-| Goal progress fill | 300ms | `ease` | Reward feedback on number entry |
-| Input focus border | 150ms | `ease` | Fast enough to feel responsive |
-| Live recalculation | ~0ms | — | Synchronous JS — no perceived delay |
-
-Live recalculation (savings + health score updating on every `oninput` event) was a deliberate choice over an on-blur or on-submit pattern. In usability walkthroughs, synchronous feedback made users feel in control and encouraged exploratory behaviour — entering higher numbers to see the health score improve before settling on accurate figures.
+- **Font:** Poppins. Round and friendly so money feels less scary
+- **Colours:** one calm blue, plus a fixed colour for each category (Needs blue, Wants purple, Emergency amber, Debt red, Savings green) so you learn them without trying
+- **Layout:** three-column dashboard on desktop that stacks into one column on mobile
+- **Tone:** plain words, no jargon. "₹8,000 under limit", not "variance"
 
 ---
 
-## What I Learned
+## privacy
 
-**On AI-assisted design workflows:**
-The most productive use of AI was in the gap between design decision and code output — translating a spacing decision or animation spec into CSS without looking up syntax. This kept me in design thinking mode rather than context-switching to implementation details. The risk is over-delegating judgment; I found it important to always verify AI-generated code against the original design intent before accepting it.
+There's no account, no server and no tracking. Your numbers live only in your own browser. Clearing your browser data or pressing **Reset all** removes them.
 
-**On constraint-driven design:**
-The single-file constraint eliminated scope creep more effectively than any project brief. When every feature competes for space in one file, unnecessary features don't survive. The calculator, CSV parser, and PDF export all earned their inclusion — features that didn't pass that test were cut.
-
-**On designing for two output contexts:**
-The export sheet required designing for a static, print-optimised layout within a dynamic, screen-optimised product. This is a non-trivial design problem — what reads well at 1440px wide on a dashboard can fail at 595px wide on an A4 page. Designing the export sheet as a completely separate layout system was the right call.
+*₹ealize is for learning, not financial advice. Government rates change, so always check the latest one.*
 
 ---
 
-## Accessibility Notes
+## made with
 
-Current state and known gaps for a future audit:
-
-- ✅ Colour contrast on text meets WCAG AA on white surfaces
-- ✅ Interactive elements have visible focus states
-- ⚠️ Donut chart has no ARIA label — screen reader users cannot access the data it represents
-- ⚠️ Toggle switches use CSS-only — no `role="switch"` or `aria-checked` attributes
-- ⚠️ Modal does not trap focus — keyboard users can tab out of the overlay
-- ⚠️ No responsive breakpoints — layout breaks below ~1024px
-
-These are documented as known issues and are prioritised in the roadmap.
+- Figma for the design
+- HTML, CSS and JavaScript, vibe coded with [Claude](https://claude.ai)
 
 ---
 
-## Roadmap
+## what's next
 
-- [ ] ARIA compliance pass (chart, toggles, modal focus trap)
-- [ ] Mobile-responsive layout (target: 375px+)
-- [ ] Dark mode (CSS variable swap, no JS required)
-- [ ] Monthly history — persistent multi-month comparison
-- [ ] Multiple budget profiles
-- [ ] AI-powered transaction categorisation on CSV import
-- [ ] Onboarding flow for first-time users
+- [ ] test it with the friends who inspired it
+- [ ] work with more bank statement formats
+- [ ] more interactive guides
+- [ ] more than one savings goal
 
 ---
 
-## Tech Stack
-
-| Layer | Tool | Notes |
-|---|---|---|
-| Structure & logic | HTML5 / Vanilla JS | No framework — reduces load time to ~0ms |
-| Styling | CSS3 custom properties | Design token system via `:root` variables |
-| Charting | [Chart.js 4](https://www.chartjs.org/) | Doughnut only — loaded via CDN |
-| PDF rendering | [html2canvas](https://html2canvas.hertzen.com/) + [jsPDF](https://github.com/parallax/jsPDF) | Canvas screenshot → A4 PDF with multi-page support |
-| Persistence | `localStorage` | Serialised JSON, keyed by version string |
-| Typography | Google Fonts (DM Sans + DM Mono) | Loaded async — fallback to system sans-serif |
-| AI tooling | [Claude (Anthropic)](https://claude.ai) | Design iteration, code generation, documentation |
-
----
-
+made by **Kokil Tamta**, product designer in Uttarakhand 🏔️
+[portfolio](https://kokiltamta.in) · [linkedin](https://linkedin.com/in/kokil-tamta)
