@@ -90,7 +90,8 @@ Guides end with something you can act on. The safety-net guide has a calculator 
 <img width="1400" height="875" alt="11-floating-calculator" src="https://github.com/user-attachments/assets/15c3d37e-829d-45c2-96fc-8dff7845329d" />
 
 It works on a phone too, with the layout stacking into one column.
-<img width="400" height="500" alt="12-mobile" src="https://github.com/user-attachments/assets/447c96bd-7c22-4696-b7b2-c8108e6ec1f4" />
+
+<img width="350" height="500" alt="12-mobile" src="https://github.com/user-attachments/assets/447c96bd-7c22-4696-b7b2-c8108e6ec1f4" />
 
 ---
 
