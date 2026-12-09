@@ -4,7 +4,7 @@
 
 No sign-up. No backend. No jargon. Just open `index.html` and start.
 
-<img width="1400" height="875" alt="01-planner-sample" src="https://github.com/user-attachments/assets/d3ff92ef-e1a3-4583-8f11-01c539027cc5" />
+<img width="500" height="300" alt="01-planner-sample" src="https://github.com/user-attachments/assets/d3ff92ef-e1a3-4583-8f11-01c539027cc5" />
 
 ---
 
